@@ -1,0 +1,32 @@
+Last Updated: July 15, 2026
+
+This privacy policy governs your use of the software application 3D Earth Live Wallpaper ("Application") for mobile devices, which was created by [Your Developer Name/Company Name]. The Application is a high-fidelity 3D live wallpaper representing the Earth and Moon with real-time astronomical lighting, weather synchronization, and gyroscope parallax effects.
+
+1. Information Collection and Use
+Location Information
+The Application requires permissions to access your device’s location (ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION). This information is used solely to:
+
+Synchronize Local Weather: Determine the current temperature and weather conditions at your location to dynamically render atmospheric effects (e.g., cloud cover and lighting) on the 3D Earth.
+Local Perspective Rendering: Align the camera's initial viewpoint with your actual geographic longitude to represent the Earth as seen from your perspective.
+Data Handling: Your location data is processed locally on your device and sent anonymously to weather service APIs (such as OpenWeatherMap) to fetch weather updates. We do not store, trace, or share your location coordinates on any database or server, nor do we track your location in the background.
+
+Gyroscope and Motion Sensors
+The Application reads raw sensor inputs from your device's gyroscope to power the interactive 3D parallax scrolling effect.
+
+This data is processed in real-time, volatile memory and is never recorded, stored, or transmitted off your device.
+Internet Connection
+The Application requires internet access to:
+
+Download high-resolution Earth, Moon, and cloud texture maps during setup.
+Fetch real-time weather reports for your coordinate area.
+2. Third-Party Services
+The Application queries public APIs to retrieve weather data. These third-party services do not receive any personally identifiable information other than the geographic coordinates required to fetch the weather report.
+
+3. Data Retention and Sharing
+No Data Retention: We do not collect or store any personal data. All app preferences, locations, and weather details are stored locally on your device's private storage (SharedPreferences) and are deleted when the Application is uninstalled.
+No Data Sharing: Since we do not collect or store any personal data, we do not share, sell, or trade your data with any third-party advertising networks, analytics providers, or marketing agencies.
+4. Children’s Privacy
+The Application does not collect or request any personal information from children under the age of 13. The Application is compliant with the Children's Online Privacy Protection Act (COPPA).
+
+5. Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. You are advised to review this policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
